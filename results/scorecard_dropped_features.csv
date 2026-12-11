@@ -1,0 +1,12 @@
+,reason
+pay_to_limit_6m,IV 0.0197 < 0.02
+bill_m1,IV 0.0061 < 0.02
+months_delinq_6m,|corr| > 0.7 with status_m1
+max_delinq_3m,|corr| > 0.7 with status_m1
+util_max_6m,|corr| > 0.7 with util_avg_6m
+util_m1,|corr| > 0.7 with util_avg_6m
+status_m2,wrong-sign coefficient (multicollinearity)
+status_m3,wrong-sign coefficient (multicollinearity)
+pay_ratio_m1,wrong-sign coefficient (multicollinearity)
+delinq_trend,wrong-sign coefficient (multicollinearity)
+months_paid_full_6m,wrong-sign coefficient (multicollinearity)
